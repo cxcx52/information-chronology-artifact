@@ -148,8 +148,10 @@ recorded environment and expected terminal output.
 
 ## Publishing note
 
-The directory is ready to initialize as a Git repository. Generated run logs
-remain under the ignored `outputs/` directory and are not part of the public
-source tree. Before public release, the owner should choose the intended
-identity metadata and software/data license and add the final paper or preprint
-link. The exact checklist is in [PUBLISHING_CHECKLIST.md](PUBLISHING_CHECKLIST.md).
+This repository is published at
+[github.com/cxcx52/information-chronology-artifact](https://github.com/cxcx52/information-chronology-artifact).
+Generated run logs remain under the ignored `outputs/` directory and are not
+part of the public source tree. Before a tagged archival release, the owner
+should add the intended identity metadata, software/data license, and final
+paper or preprint link. The remaining steps are listed in
+[PUBLISHING_CHECKLIST.md](PUBLISHING_CHECKLIST.md).
