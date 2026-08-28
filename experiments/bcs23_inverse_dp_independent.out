@@ -1,0 +1,10 @@
+depth_1_finite_exact=67
+depth_2_finite_exact=183
+depth_3_finite_exact=282
+unique_local_profiles_read=83810
+dp_dataflow=INVERSE_WITNESS_BRANCH_SCATTER
+arithmetic=EXACT_UNSIGNED_FIXED_POINT_UPPER
+state_sha256=C018BF5188C9D699DDC2C37C22507DF2504B5CC785031D94E07C877EBFABF636
+inverse_dp_byte_identical=PROVED
+wall_seconds=11.51
+maximum_rss_kb=14852

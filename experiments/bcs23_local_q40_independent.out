@@ -1,0 +1,9 @@
+all_triples_reconstructed=2763520
+unique_profiles_verified=83810
+minimum_profile_multiplicity=1
+maximum_profile_multiplicity=816
+every_triple_maps_to_certificate=PROVED
+every_certificate_profile_is_attained=PROVED
+local_q40_moment_profiles=PROVED_BY_INDEPENDENT_DATAFLOW
+wall_seconds=105.58
+maximum_rss_kb=13536

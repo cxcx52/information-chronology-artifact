@@ -1,0 +1,6 @@
+table_sha256=37A694EB4317A9384622FC76704A7E1F3215A36BC1A6F6CD5DF7BC6392EA6F10
+entries_checked_per_function=16384
+minimum_positive_sine_lower=26985398071
+maximum_cosine_upper=2199023255552
+binary_format=PROVED
+all_q40_endpoints=PROVED_BY_INDEPENDENT_ARB_RECOMPUTATION

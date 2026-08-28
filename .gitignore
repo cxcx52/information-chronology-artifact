@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+build/
+*.exe
+*.o
+*.obj
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+.DS_Store
